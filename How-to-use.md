@@ -25,4 +25,18 @@ mission_control_station.selectMission(name)
 mission_control_station.activateMission()
 mission_control_station.missionDuration()
 
+
+mission_control_station.getSpaceStations()
+
+mission_control_station.getLocatableObjects()
+
+mission_control_station.selectSpaceStation(name)
+
+mission_control_station.selectObjectToLocate(name)
+
+mission_control_station.locateObject()
+
+mission_control_station.getLocationData()
+
+mission_control_station.setCoordinates(x,z)
 ## Check configs to tweak missions duration, minable resources and researchable bodies
