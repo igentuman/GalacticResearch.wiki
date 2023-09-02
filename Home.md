@@ -1,1 +1,1 @@
-Welcome to the GalacticResearch wiki!
+[How to use](How-to-use)
